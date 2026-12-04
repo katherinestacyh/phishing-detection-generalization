@@ -1,0 +1,16 @@
+setting,value
+training_file,controlled_train_label_checked_v2.csv
+validation_file,controlled_validation_v2.csv
+reserved_test_file,controlled_test_v2.csv
+test_evaluated_once,True
+train_only_tfidf_fit,True
+tfidf_max_features,30000
+tfidf_min_df,3
+tfidf_ngram_range,"(1, 2)"
+tfidf_sublinear_tf,True
+logistic_regression,liblinear; max_iter=1000; random_state=42
+linear_svm,C=1.0; dual=False; max_iter=5000; random_state=42
+majority_dummy,most_frequent
+model_selection_before_test,Logistic Regression primary; SVM comparator
+normalization_defense_included,False
+test_used_for_tuning,False
