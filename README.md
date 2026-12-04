@@ -59,7 +59,7 @@ The targeted normalization defense restored the clean-validation results under t
 
 ## Reproducibility
 
-Create and activate a Python virtual environment, then install the required dependencies once the project requirements file has been finalized:
+Create and activate a Python virtual environment, then install the dependencies listed in requirements.txt
 
 ```bash
 python3 -m venv .venv
@@ -80,6 +80,15 @@ python src/30_model_explainability.py
 Run Script 31 only as a documented final-evaluation reproduction, not for selecting or tuning a new model using test results. Its output-overwrite safeguards may require an appropriate clean reproduction workspace.
 
 Script order for rebuilding all intermediate data depends on the original source files and is documented by the numbered preparation scripts. Their input paths should be verified before an independent reproduction attempt.
+
+## Additional Documentation
+
+The following documents provide additional details about the project:
+
+- **[Model Card](docs/MODEL_CARD.md):** Describes the models, intended use, training data, evaluation results, limitations, and responsible AI considerations.
+- **[Monitoring and Response Plan](docs/MONITORING_RESPONSE_PLAN.md):** Outlines proposed monitoring metrics, feedback procedures, analyst review, and responses to model performance deterioration.
+
+These documents describe our research findings and proposed deployment safeguards. No production email filtering or live monitoring system was implemented.
 
 ## Limitations
 
