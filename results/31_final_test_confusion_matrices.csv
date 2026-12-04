@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp
+Majority Class Dummy,6040,0,5111,0
+Logistic Regression,5950,90,69,5042
+Linear SVM,5983,57,51,5060
